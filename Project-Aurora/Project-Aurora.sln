@@ -1,0 +1,88 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33414.496
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Aurora-Updater", "Aurora-Updater\Aurora-Updater.csproj", "{6F81D40A-6AA0-4C8B-A395-779EF3003CA4}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ColorBox", "ColorBox\ColorBox.csproj", "{40085232-ACED-4CBE-945B-90BA8153C151}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PluginCompiler", "PluginCompiler\PluginCompiler.csproj", "{89760F46-E473-4F9A-A85A-A56F6DFB8730}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Project-Aurora", "Project-Aurora\Project-Aurora.csproj", "{18D2D471-3F57-4ECE-9C62-836A801473D8}"
+	ProjectSection(ProjectDependencies) = postProject
+		{40085232-ACED-4CBE-945B-90BA8153C151} = {40085232-ACED-4CBE-945B-90BA8153C151}
+		{89760F46-E473-4F9A-A85A-A56F6DFB8730} = {89760F46-E473-4F9A-A85A-A56F6DFB8730}
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MemoryAccessProfiles", "MemoryAccessProfiles\MemoryAccessProfiles.csproj", "{DD71932E-8E70-4733-AD2B-4BA3C2BA2409}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AuroraDeviceManager", "AuroraDeviceManager\AuroraDeviceManager.csproj", "{86F15079-BB2C-499D-ACD7-A7086CEB8720}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AuroraCommon", "AuroraCommon\AuroraCommon.csproj", "{743820FF-0E94-4EDC-A75E-BFCD5B2DD9BA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{EE713C46-845C-4C8B-B406-4B8A8DF9DBFD}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		..\.github\workflows\aurora-release.yml = ..\.github\workflows\aurora-release.yml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExeMover", "ExeMover\ExeMover.csproj", "{41D44E05-290D-4527-AA35-F95019934039}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeviceManagerSourceGenerator", "DeviceManagerSourceGenerator\DeviceManagerSourceGenerator\DeviceManagerSourceGenerator.csproj", "{749B26B4-BFF1-47E9-A639-4A458E367C1D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuroraSourceGenerator", "AuroraSourceGenerator\AuroraSourceGenerator\AuroraSourceGenerator.csproj", "{B695C41A-4809-489A-802C-ACBEA4C77614}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6F81D40A-6AA0-4C8B-A395-779EF3003CA4}.Release|x64.ActiveCfg = Release|x64
+		{6F81D40A-6AA0-4C8B-A395-779EF3003CA4}.Release|x64.Build.0 = Release|x64
+		{6F81D40A-6AA0-4C8B-A395-779EF3003CA4}.Debug|x64.ActiveCfg = Debug|x64
+		{6F81D40A-6AA0-4C8B-A395-779EF3003CA4}.Debug|x64.Build.0 = Debug|x64
+		{40085232-ACED-4CBE-945B-90BA8153C151}.Debug|x64.ActiveCfg = Debug|x64
+		{40085232-ACED-4CBE-945B-90BA8153C151}.Debug|x64.Build.0 = Debug|x64
+		{40085232-ACED-4CBE-945B-90BA8153C151}.Release|x64.ActiveCfg = Release|x64
+		{40085232-ACED-4CBE-945B-90BA8153C151}.Release|x64.Build.0 = Release|x64
+		{89760F46-E473-4F9A-A85A-A56F6DFB8730}.Debug|x64.ActiveCfg = Debug|x64
+		{89760F46-E473-4F9A-A85A-A56F6DFB8730}.Debug|x64.Build.0 = Debug|x64
+		{89760F46-E473-4F9A-A85A-A56F6DFB8730}.Release|x64.ActiveCfg = Release|x64
+		{89760F46-E473-4F9A-A85A-A56F6DFB8730}.Release|x64.Build.0 = Release|x64
+		{18D2D471-3F57-4ECE-9C62-836A801473D8}.Release|x64.ActiveCfg = Release|x64
+		{18D2D471-3F57-4ECE-9C62-836A801473D8}.Release|x64.Build.0 = Release|x64
+		{18D2D471-3F57-4ECE-9C62-836A801473D8}.Debug|x64.ActiveCfg = Debug|x64
+		{18D2D471-3F57-4ECE-9C62-836A801473D8}.Debug|x64.Build.0 = Debug|x64
+		{DD71932E-8E70-4733-AD2B-4BA3C2BA2409}.Release|x64.ActiveCfg = Release|x64
+		{DD71932E-8E70-4733-AD2B-4BA3C2BA2409}.Release|x64.Build.0 = Release|x64
+		{DD71932E-8E70-4733-AD2B-4BA3C2BA2409}.Debug|x64.ActiveCfg = Debug|x64
+		{DD71932E-8E70-4733-AD2B-4BA3C2BA2409}.Debug|x64.Build.0 = Debug|x64
+		{743820FF-0E94-4EDC-A75E-BFCD5B2DD9BA}.Debug|x64.ActiveCfg = Debug|x64
+		{743820FF-0E94-4EDC-A75E-BFCD5B2DD9BA}.Debug|x64.Build.0 = Debug|x64
+		{743820FF-0E94-4EDC-A75E-BFCD5B2DD9BA}.Release|x64.ActiveCfg = Release|x64
+		{743820FF-0E94-4EDC-A75E-BFCD5B2DD9BA}.Release|x64.Build.0 = Release|x64
+		{86F15079-BB2C-499D-ACD7-A7086CEB8720}.Debug|x64.ActiveCfg = Debug|x64
+		{86F15079-BB2C-499D-ACD7-A7086CEB8720}.Debug|x64.Build.0 = Debug|x64
+		{86F15079-BB2C-499D-ACD7-A7086CEB8720}.Release|x64.ActiveCfg = Release|x64
+		{86F15079-BB2C-499D-ACD7-A7086CEB8720}.Release|x64.Build.0 = Release|x64
+		{41D44E05-290D-4527-AA35-F95019934039}.Debug|x64.ActiveCfg = Debug|x64
+		{41D44E05-290D-4527-AA35-F95019934039}.Debug|x64.Build.0 = Debug|x64
+		{41D44E05-290D-4527-AA35-F95019934039}.Release|x64.ActiveCfg = Release|x64
+		{41D44E05-290D-4527-AA35-F95019934039}.Release|x64.Build.0 = Release|x64
+		{749B26B4-BFF1-47E9-A639-4A458E367C1D}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{749B26B4-BFF1-47E9-A639-4A458E367C1D}.Debug|x64.Build.0 = Debug|Any CPU
+		{749B26B4-BFF1-47E9-A639-4A458E367C1D}.Release|x64.ActiveCfg = Release|Any CPU
+		{749B26B4-BFF1-47E9-A639-4A458E367C1D}.Release|x64.Build.0 = Release|Any CPU
+		{B695C41A-4809-489A-802C-ACBEA4C77614}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{B695C41A-4809-489A-802C-ACBEA4C77614}.Debug|x64.Build.0 = Debug|Any CPU
+		{B695C41A-4809-489A-802C-ACBEA4C77614}.Release|x64.ActiveCfg = Release|Any CPU
+		{B695C41A-4809-489A-802C-ACBEA4C77614}.Release|x64.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {490F6EB6-991A-412C-B8F2-336A989F162A}
+	EndGlobalSection
+EndGlobal

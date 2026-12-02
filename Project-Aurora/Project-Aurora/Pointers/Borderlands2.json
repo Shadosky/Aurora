@@ -1,0 +1,21 @@
+﻿{
+  "Health_maximum": {
+    "baseAddress": "23775880",
+    "pointers": [ "48", "164", "888" ]
+  },
+
+  "Health_current": {
+    "baseAddress": "23775880",
+    "pointers": [ "48", "468", "0", "164", "884" ]
+  },
+
+  "Shield_maximum": {
+    "baseAddress": "23775880",
+    "pointers": [ "48", "468", "28", "164", "1912" ]
+  },
+
+  "Shield_current": {
+    "baseAddress": "23775880",
+    "pointers": [ "52", "404", "400", "1908" ]
+  }
+}

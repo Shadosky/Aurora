@@ -1,0 +1,70 @@
+using System.Diagnostics;
+using System.Windows;
+using System.Windows.Controls;
+using AuroraRgb.Profiles.Slime_Rancher.GSI;
+using AuroraRgb.Profiles.Slime_Rancher.GSI.Nodes;
+
+namespace AuroraRgb.Profiles.Slime_Rancher;
+
+/// <summary>
+/// Interaction logic for Control_Slime_Rancher.xaml
+/// </summary>
+public partial class Control_Slime_Rancher
+{
+    private Application profile;
+
+    public Control_Slime_Rancher(Application profile)
+    {
+        this.profile = profile;
+
+        InitializeComponent();
+    }
+
+    #region Overview handlers
+
+    private void GoToSRMLPage_Click(object? sender, RoutedEventArgs e)
+    {
+        Process.Start("explorer", @"https://www.nexusmods.com/slimerancher/mods/2");
+    }
+
+    private void GoToModDownloadPage_Click(object? sender, RoutedEventArgs e)
+    {
+        Process.Start("explorer", @"https://www.nexusmods.com/slimerancher/mods/18");
+    }
+
+    #endregion
+        
+    #region Preview Handlers
+    private GameStateSlimeRancher State => profile.Config.Event.GameState as GameStateSlimeRancher;
+
+    private void InGameCh_Checked(object? sender, RoutedEventArgs e)
+    {
+        if ((sender as CheckBox).IsChecked == true)
+        {
+            State.GameState.State = GameStateEnum.InGame;
+        }
+        else
+        {
+            State.GameState.State = GameStateEnum.Menu;
+        }
+    }
+
+    private void HealthSlider_ValueChanged(object? sender, RoutedPropertyChangedEventArgs<double> e)
+    {
+        State.Player.Health.Current = (int)e.NewValue;
+        State.Player.Health.Max = 100;
+    }
+
+    private void EnergySlider_ValueChanged(object? sender, RoutedPropertyChangedEventArgs<double> e)
+    {
+        State.Player.Energy.Current = (int)e.NewValue;
+        State.Player.Energy.Max = 100;
+    }
+
+    private void RadSlider_ValueChanged(object? sender, RoutedPropertyChangedEventArgs<double> e)
+    {
+        State.Player.Radiation.Current = (int)e.NewValue;
+        State.Player.Radiation.Max = 100;
+    }
+    #endregion
+}

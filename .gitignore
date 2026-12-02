@@ -15,6 +15,7 @@ local.properties
 .classpath
 .settings/
 .loadpath
+.sonarqube/
 
 # External tool builders
 .externalToolBuilders/
@@ -40,6 +41,7 @@ local.properties
 *.suo
 *.user
 *.sln.docstates
+/.vs
 
 # Build results
 
@@ -85,6 +87,12 @@ ipch/
 *.opensdf
 *.sdf
 *.cachefile
+
+# Visual Studi C++ compile files
+*.exp
+*.iobj
+*.ipdb
+*.lib
 
 # Visual Studio profiler
 *.psess
@@ -214,5 +222,28 @@ pip-log.txt
 
 #Mr Developer
 .mr.developer.cfg
-Project-Aurora.VC.opendb
+Project-Aurora/Project-Aurora.VC.opendb
 .vs/config/applicationhost.config
+Project-Aurora/Project-Aurora/documentation/Aurora.XML
+Project-Aurora/Project-Aurora.VC.VC.opendb
+Project-Aurora/Project-Aurora.VC.opendb
+Project-Aurora/Project-Aurora.VC.db
+Web Installer/output/*
+Project-Aurora/.vs/*
+Project-Aurora/.idea/*
+
+# NuGet Packages
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+# except build/, which is used as an MSBuild target.
+!**/packages/build/
+# Uncomment if necessary however generally it will be regenerated when needed
+#!**/packages/repositories.config
+# NuGet v3's project.json files produces more ignoreable files
+*.nuget.props
+
+Project-Aurora/Project-Aurora/Resources/Win64/
+
+Project-Aurora/Project-Aurora/Resources/Win32/
+*_wpftmp.csproj

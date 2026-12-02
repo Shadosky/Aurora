@@ -1,0 +1,10 @@
+﻿<UserControl x:Class="AuroraRgb.Settings.Overrides.Logic.Control_ConditionGSIBoolean"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:controls="clr-namespace:AuroraRgb.Controls"
+             xmlns:utils="clr-namespace:AuroraRgb.Utils"
+             mc:Ignorable="d">
+    <controls:GameStateParameterPicker SelectedPath="{Binding VariablePath}" PropertyType="Boolean" Application="{utils:AttachedApplicationBinding}" />
+</UserControl>

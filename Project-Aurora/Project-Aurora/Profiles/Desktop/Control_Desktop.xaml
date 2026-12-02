@@ -1,0 +1,19 @@
+﻿<UserControl
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             x:Class="AuroraRgb.Profiles.Desktop.Control_Desktop"
+             mc:Ignorable="d"
+             d:DesignHeight="261.972" d:DesignWidth="850">
+
+    <Grid>
+        <TabControl>
+            <TabItem Header="Overview for Desktop">
+                <Grid>
+                    <TextBlock Margin="10,30,0,0" VerticalAlignment="Top" TextWrapping="Wrap" HorizontalAlignment="Left" Width="770"><Run Text="This is a profile for Desktop effects. This profile will be active during non-gaming profiles."/><LineBreak/><Run/><LineBreak/><Run Text="This profile includes CPU and RAM usage indicators, a shortcuts assistant, color zones, and interactive effects."/></TextBlock>
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</UserControl>
